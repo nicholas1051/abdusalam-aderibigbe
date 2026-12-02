@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abdulsalam Aderibigbe — leadership, development, research and public policy portfolio.">
+  <meta name="theme-color" content="#142d35">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Abdulsalam Aderibigbe | Leadership & Development</title>
+  <style>
+    :root {
+      --ink:#172d35; --navy:#142d35; --navy2:#203e43; --green:#47796d;
+      --mint:#dce9e2; --gold:#c49a5b; --muted:#64777a; --paper:#fbfaf6;
+      --soft:#f0f3ee; --line:#dbe2dc; --white:#fff; --max:1180px;
+      --shadow:0 16px 44px rgba(20,45,53,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    img,svg,video{max-width:100%}
+    body{overflow-x:clip}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    h1,h2,h3,.quote-band blockquote{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto}
+    .hero-copy,.section-intro,.about-copy p,.timeline-card p,.research-panel p,.credential p,.area p,.vision-card p,.contact p{text-align:justify;hyphens:auto}
+    a{color:var(--green);text-decoration:none}
+    a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+    .wrap{width:min(var(--max),calc(100% - clamp(30px,5vw,60px)));margin:0 auto}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(251,250,246,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;flex-direction:column;color:var(--navy);font-weight:850;letter-spacing:.04em;line-height:1.15;font-size:13px}
+    .brand small{margin-top:6px;color:var(--muted);font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:22px}
+    .nav-links a{font-size:10px;font-weight:850;letter-spacing:.09em;color:#465c60}
+    .nav-links a:hover{color:var(--green);text-decoration:none}
+    .menu-button{display:none;padding:9px 13px;border:1px solid var(--line);border-radius:6px;background:white;color:var(--navy);font-weight:750}
+    .hero{background:var(--navy);color:white;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:700px;height:700px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-250px;top:-320px;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 150px rgba(255,255,255,.018)}
+    .hero-inner{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(32px,6vw,70px);align-items:center;padding:clamp(52px,9vw,88px) 0 clamp(56px,9vw,92px)}
+    .eyebrow,.kicker{font-size:10px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow{color:#b6d5c8}
+    h1{font-size:clamp(38px,7vw,78px);line-height:1.02;letter-spacing:-.035em;margin:17px 0 16px;color:white}
+    .hero-role{font-size:clamp(13px,1.7vw,17px);font-weight:650;color:#d0e0d9;letter-spacing:.03em}
+    .hero-copy{max-width:720px;color:#d5e0dd;font-size:15px;margin:24px 0 30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:11px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:0 18px;border-radius:4px;font-size:10px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;transition:.2s ease}
+    .btn-primary{background:#c6dccf;color:var(--navy)}.btn-primary:hover{background:white;color:var(--navy);text-decoration:none;transform:translateY(-2px)}
+    .btn-outline{border:1px solid rgba(255,255,255,.35);color:white}.btn-outline:hover{color:white;background:rgba(255,255,255,.09);text-decoration:none}
+    @property --border-angle{syntax:"<angle>";initial-value:0deg;inherits:false}
+    .photo-frame{position:relative;padding:14px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.045);min-height:360px;display:flex;align-items:stretch;animation:border-spin 8s linear infinite}
+    .photo-frame::before{content:"";position:absolute;inset:-1px;padding:1px;background:conic-gradient(from var(--border-angle),transparent 0deg,var(--glow-a,rgba(198,220,207,.85)) 80deg,var(--glow-b,rgba(196,154,91,.85)) 170deg,transparent 260deg,transparent 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;pointer-events:none;z-index:2}
+    @keyframes border-spin{to{--border-angle:360deg}}
+    @media(prefers-reduced-motion:reduce){.photo-frame{animation:none}}
+    .photo-placeholder{width:100%;min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;border:1px dashed #a9c3b6;background:repeating-linear-gradient(135deg,rgba(71,121,109,.06),rgba(71,121,109,.06) 8px,transparent 8px,transparent 16px);color:#74847d}
+    .photo-placeholder strong{font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+    .photo-placeholder span{font-size:10px;line-height:1.5;max-width:245px;margin-top:7px}
+    .hero .photo-placeholder{color:#dce8e1;border-color:rgba(220,232,225,.45);background:repeating-linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.045) 8px,transparent 8px,transparent 16px)}
+    .camera{width:34px;height:26px;border:2px solid currentColor;border-radius:4px;position:relative;margin-bottom:13px;opacity:.7}
+    .camera:before{content:"";position:absolute;width:9px;height:9px;border:2px solid currentColor;border-radius:50%;left:10px;top:6px}
+    .camera:after{content:"";position:absolute;width:10px;height:5px;top:-6px;left:10px;background:currentColor;border-radius:3px 3px 0 0}
+    .profile-rotator{position:relative;width:100%;min-height:360px}
+    .profile-rotator a{position:absolute;inset:0;display:block;opacity:0;transition:opacity .8s ease;pointer-events:none}
+    .profile-rotator a.active{opacity:1;pointer-events:auto}
+    .profile-rotator img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+    .profile-dots{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:7px;z-index:3}
+    .profile-dots button{width:8px;height:8px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.85);background:rgba(20,45,53,.35);cursor:pointer;transition:.2s ease}
+    .profile-dots button.active{background:white;transform:scale(1.2)}
+    .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
+    .progress span{display:block;height:100%;width:0;background:var(--green);transition:width .08s linear}
+    .nav-links a.active{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+    .filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 34px}
+    .filter-chip{border:1px solid var(--line);background:white;color:var(--muted);border-radius:50px;padding:8px 14px;font-size:9px;font-weight:850;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:.2s ease}
+    .filter-chip:hover{border-color:var(--green);color:var(--green)}
+    .filter-chip.active{background:var(--navy);border-color:var(--navy);color:white}
+    .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+    .js .reveal.is-visible{opacity:1;transform:none}
+    .lightbox{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;gap:18px;padding:30px;background:rgba(8,24,29,.94);backdrop-filter:blur(8px)}
+    .lightbox.open{display:flex}
+    .lb-figure{margin:0;max-width:min(1100px,88vw);display:flex;flex-direction:column;align-items:center;gap:12px}
+    .lb-figure img{max-width:100%;max-height:78vh;object-fit:contain;border:1px solid rgba(255,255,255,.22);background:#0c2229}
+    .lb-figure figcaption{width:100%;display:flex;justify-content:space-between;gap:20px;color:#dce8e1;font-size:11px;line-height:1.5}
+    #lbCounter{white-space:nowrap;color:#a9cfc0;font-weight:800}
+    .lb-close,.lb-nav{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:white;font-size:22px;cursor:pointer;transition:.2s ease}
+    .lb-close{position:absolute;top:24px;right:24px}
+    .lb-close:hover,.lb-nav:hover{background:rgba(255,255,255,.16)}
+    .lb-nav.disabled{opacity:.3;pointer-events:none}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.photo-gallery img{transition:none}}
+    section{scroll-margin-top:90px}
+    .section{padding:clamp(56px,8vw,82px) 0}.section.alt{background:var(--soft)}
+    .section-head{max-width:750px;margin-bottom:38px}
+    .kicker{color:var(--green)}
+    h2{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.03em;color:var(--navy);margin:9px 0 13px}
+    .section-intro{font-size:14px;color:var(--muted);margin:0;max-width:720px}
+    .about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:55px;align-items:start}
+    .about-note{padding:26px;background:var(--mint);border-left:3px solid var(--green);font-size:18px;line-height:1.45;font-weight:700;color:var(--navy)}
+    .about-copy p{margin:0 0 15px;color:#52666a;font-size:14px}
+    .timeline{position:relative;margin-left:10px}
+    .timeline:before{content:"";position:absolute;left:116px;top:8px;bottom:8px;width:1px;background:#cbd8d0}
+    .timeline-item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:50px;position:relative;padding-bottom:38px}
+    .timeline-item:last-child{padding-bottom:0}
+    .timeline-date{text-align:right;padding-top:8px;color:var(--green);font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;line-height:1.55}
+    .timeline-dot{position:absolute;left:110px;top:8px;width:13px;height:13px;border:3px solid var(--green);border-radius:50%;background:var(--soft);z-index:2}
+    .timeline-card{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:24px;background:white;border:1px solid var(--line);padding:25px;box-shadow:0 6px 24px rgba(20,45,53,.035)}
+    .timeline-card.no-photo{grid-template-columns:1fr}
+    .timeline-card>div{min-width:0}
+    .timeline-card h3,.credential h3,.area h3,.vision-card h3,.research-panel h3,.contact-details a{overflow-wrap:anywhere}
+    .timeline-card h3{font-size:20px;line-height:1.25;letter-spacing:-.015em;color:var(--navy);margin:0 0 6px}
+    .org{font-size:12px;font-weight:850;color:var(--green);margin-bottom:2px}
+    .place{font-size:10px;font-weight:750;color:#7b8a8b;margin-bottom:14px}
+    .timeline-card p{font-size:12px;color:#596d70;margin:0 0 10px}
+    .timeline-card ul{padding-left:17px;margin:7px 0 13px;color:#596d70;font-size:11px}
+    .timeline-card li{margin-bottom:5px}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 12px}
+    .tag{font-size:9px;font-weight:800;color:#4e7168;background:#f4f8f4;border:1px solid #dce8df;border-radius:50px;padding:5px 9px;line-height:1.2}
+    .links{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px}
+    .links a{font-size:9px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    .pending{font-size:9px;font-weight:750;color:#9b8866}
+    .timeline-photo{min-height:165px;display:flex;align-self:start}
+    .timeline-photo .photo-placeholder{min-height:165px;padding:12px}
+    .timeline-photo .photo-placeholder span{font-size:9px}
+    .photo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%;align-content:start}
+    .photo-gallery a{display:block;aspect-ratio:1.22/1;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+    .photo-gallery a.wide{grid-column:span 2;aspect-ratio:2.2/1}
+    .photo-gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+    .photo-gallery a:hover img{transform:scale(1.04)}
+    .photo-caption{font-size:9px!important;line-height:1.4;color:var(--muted)!important;margin:7px 0 0!important}
+    .credential .credential-image{width:100%;height:94px;object-fit:cover;display:block;margin:0 0 11px;border:1px solid var(--line)}
+    .metrics-heading{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--navy);font-weight:900;margin:18px 0 9px}
+    .metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,118px),1fr));gap:8px;margin:0 0 13px}
+    .metric{background:#f6f8f5;border:1px solid #e3e9e2;padding:11px 10px;min-height:74px}
+    .metric strong{display:block;color:var(--navy);font-size:21px;line-height:1.1;letter-spacing:-.04em}
+    .metric span{display:block;margin-top:5px;color:#67797a;font-size:9px;line-height:1.35;font-weight:750}
+    .metric-note{font-size:10px!important;color:#7b8581!important;font-style:italic}
+    .credential-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .credential{background:white;border:1px solid var(--line);padding:20px;min-height:154px}
+    .credential .year{color:var(--green);font-size:9px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+    .credential h3{font-size:15px;line-height:1.25;color:var(--navy);margin:9px 0 7px}
+    .credential p{font-size:11px;color:var(--muted);margin:0 0 12px}
+    .credential a{font-size:9px;font-weight:900;letter-spacing:.07em;text-transform:uppercase}
+    .areas-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:11px}
+    .area{background:white;border-top:3px solid var(--green);padding:20px 17px;min-height:185px;box-shadow:0 5px 22px rgba(20,45,53,.03)}
+    .area-number{font-size:10px;color:#9cb5a7;font-weight:900;letter-spacing:.13em}
+    .area h3{font-size:15px;line-height:1.25;color:var(--navy);margin:15px 0 8px}
+    .area p{font-size:10px;color:var(--muted);margin:0;line-height:1.55}
+    .research-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .research-panel{background:white;border:1px solid var(--line);padding:27px}
+    .research-panel h3{font-size:19px;color:var(--navy);margin:0 0 14px}
+    .research-panel p,.research-panel ul{font-size:12px;color:#5c7072}
+    .research-panel ul{padding-left:18px}.research-panel li{margin-bottom:7px}
+    .quote-band{background:var(--navy2);color:white;padding:clamp(40px,6vw,58px) 0}
+    .quote-band blockquote{max-width:880px;font-size:clamp(21px,3vw,33px);line-height:1.32;letter-spacing:-.025em;font-weight:650;margin:0}
+    .quote-band p{margin:17px 0 0;color:#b9d5c8;font-size:9px;letter-spacing:.18em;text-transform:uppercase;font-weight:900}
+    .vision-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .vision-card{background:white;border:1px solid var(--line);padding:24px}
+    .vision-card h3{font-size:16px;color:var(--navy);margin:0 0 9px}
+    .vision-card p{font-size:11px;color:var(--muted);margin:0}
+    .contact{background:var(--navy);padding:clamp(48px,7vw,68px) 0;color:white}
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:end}
+    .contact h2{color:white}.contact p{font-size:13px;color:#c9d9d5;max-width:610px}
+    .contact-details{border-left:1px solid rgba(255,255,255,.24);padding-left:27px}
+    .contact-details div{font-size:12px;color:#e0e9e5;padding:8px 0}
+    .contact-details strong{display:inline-block;min-width:85px;color:#a9cfc0;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+    .contact-details a{color:white;text-decoration:underline;text-underline-offset:3px}
+    footer{background:#0c2229;color:#94a9a8;padding:17px 0;font-size:9px}
+    footer .wrap{display:flex;justify-content:space-between;gap:20px}
+
+    /* ===== Responsive system ===== */
+    @media(min-width:1500px){:root{--max:1280px}}
+    @media(max-width:1100px){
+      .nav-links{gap:16px}
+      .areas-grid{grid-template-columns:repeat(3,1fr)}
+      .credential-grid{grid-template-columns:repeat(3,1fr)}
+      .about-grid{gap:40px}
+    }
+    @media(max-width:960px){
+      .nav{min-height:64px}
+      .menu-button{display:inline-flex;align-items:center;min-height:44px}
+      .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(20,45,53,.12);padding:8px 22px 18px;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto}
+      .nav-links.open{display:flex}
+      .nav-links a{font-size:12px;padding:14px 4px;border-bottom:1px solid var(--line)}
+      .nav-links a:last-child{border-bottom:0}
+      section{scroll-margin-top:76px}
+      .timeline-card{grid-template-columns:1fr}
+      .timeline-photo{max-width:480px;min-height:0}
+      .timeline-item{gap:40px}
+      .timeline:before{left:112px}
+      .timeline-dot{left:106px}
+    }
+    @media(max-width:860px){
+      .hero-inner{grid-template-columns:1fr;gap:38px}
+      .photo-frame{min-height:0;width:100%;max-width:400px;margin:0 auto}
+      .profile-rotator{min-height:0;aspect-ratio:5/6}
+      .about-grid,.research-grid,.contact-grid{grid-template-columns:1fr;gap:26px}
+      .contact-grid{align-items:start}
+      .contact-details{border:0;border-top:1px solid rgba(255,255,255,.24);padding:16px 0 0}
+      .vision-grid{grid-template-columns:1fr 1fr}
+      .vision-card:last-child:nth-child(odd){grid-column:1/-1}
+    }
+    @media(max-width:700px){
+      .nav-links{padding-left:15px;padding-right:15px}
+      .areas-grid,.credential-grid{grid-template-columns:repeat(2,1fr)}
+      .areas-grid>.area:last-child:nth-child(odd),.credential-grid>.credential:last-child:nth-child(odd){grid-column:1/-1}
+      .vision-grid{grid-template-columns:1fr}
+      .section-head{margin-bottom:28px}
+      .timeline{margin-left:0}
+      .timeline:before{left:7px}
+      .timeline-item{grid-template-columns:1fr;gap:8px;padding-left:32px;padding-bottom:30px}
+      .timeline-date{text-align:left;padding:0}
+      .timeline-dot{left:1px;top:4px}
+      .timeline-card{padding:18px}
+      .timeline-photo{max-width:100%}
+      .research-panel{padding:21px}
+      footer .wrap{flex-direction:column;gap:6px;text-align:center}
+      .btn{min-height:48px;font-size:11px}
+      .filter-chip{padding:10px 15px;font-size:10px}
+      .eyebrow,.kicker{font-size:10.5px;letter-spacing:.16em}
+      .hero-copy{font-size:14.5px}
+      .timeline-date{font-size:11px}
+      .timeline-card p{font-size:13px}
+      .tag,.links a,.pending,.credential a{font-size:10.5px}
+      .photo-caption{font-size:10.5px!important}
+      .metric span{font-size:10.5px}
+      .metric-note{font-size:11px!important}
+      .credential p,.vision-card p{font-size:12.5px}
+      .area p{font-size:11.5px}
+      .research-panel p,.research-panel ul{font-size:13px}
+      .contact p{font-size:14px}
+      .contact-details div{font-size:14px;padding:10px 0}
+      .contact-details strong{display:block;min-width:0;margin-bottom:2px;font-size:10px}
+      footer{font-size:11px;padding:20px 0}
+      .lightbox{padding:58px 10px 84px;gap:0}
+      .lb-figure{max-width:100%}
+      .lb-figure img{max-height:calc(100vh - 190px);max-height:calc(100dvh - 190px)}
+      .lb-figure figcaption{flex-direction:column;gap:4px;font-size:12px}
+      .lb-close{top:12px;right:12px}
+      .lb-nav{position:absolute;bottom:18px}
+      .lb-prev{left:calc(50% - 56px)}
+      .lb-next{left:calc(50% + 12px)}
+    }
+    @media(max-width:560px){
+      .hero-copy,.section-intro,.about-copy p,.timeline-card p,.research-panel p,.credential p,.area p,.vision-card p,.contact p{text-align:left;hyphens:manual}
+    }
+    @media(max-width:480px){
+      .hero-actions .btn{flex:1 1 100%}
+      .brand{font-size:12px}
+      .brand small{letter-spacing:.12em;font-size:8.5px}
+      .about-note{font-size:16px;padding:20px}
+      .metrics-grid{grid-template-columns:repeat(2,1fr)}
+      .timeline-card h3{font-size:18px}
+      .filter-bar{gap:6px}
+    }
+    @media(max-width:420px){
+      .areas-grid,.credential-grid{grid-template-columns:1fr}
+      .areas-grid>.area:last-child:nth-child(odd),.credential-grid>.credential:last-child:nth-child(odd){grid-column:auto}
+      .area,.credential{min-height:0}
+    }
+    @media(max-width:340px){
+      .brand small{display:none}
+      .timeline-item{padding-left:26px}
+    }
+    @media(max-height:520px) and (orientation:landscape){
+      .topbar{position:relative}
+      .hero-inner{padding:36px 0}
+      .nav-links{max-height:none}
+      .lb-figure img{max-height:calc(100vh - 110px)}
+    }
+    @media(hover:none){
+      .photo-gallery a:hover img{transform:none}
+      .btn-primary:hover{transform:none}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">ABDULSALAM ADERIBIGBE<small>Leadership · Development · Research</small></a>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">ABOUT</a><a href="#journey">LEADERSHIP JOURNEY</a><a href="#credentials">FELLOWSHIPS</a><a href="#focus">AREAS OF LEADERSHIP</a><a href="#research">RESEARCH</a><a href="#contact">CONTACT</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow">A record of leadership, volunteering and service · 2017—Present</div>
+        <h1>Abdulsalam<br>Aderibigbe</h1>
+        <div class="hero-role">Leadership | Development | Research | Public Policy</div>
+        <p class="hero-copy">Abdulsalam Aderibigbe is a development practitioner and emerging researcher who connects public policy, enterprise development and digital inclusion. Since 2017, his work has taken him from the Niger State Governor's Office to rural Bangladesh and the United Kingdom, and today to a community resource centre in Oke-Ogun, Oyo State.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#journey">Explore the journey</a><a class="btn btn-outline" href="#contact">Professional contact</a></div>
+      </div>
+      <div class="photo-frame"><div class="profile-rotator" id="profileRotator"><a href="assets/profile_1.jpg" target="_blank" rel="noopener" class="active" aria-hidden="false"><img src="assets/profile_1.jpg" alt="Photograph 1 of Abdulsalam Aderibigbe" decoding="async"></a><a href="assets/profile_2.jpg" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/profile_2.jpg" alt="Photograph 2 of Abdulsalam Aderibigbe" decoding="async" loading="lazy"></a><div class="profile-dots" id="profileDots" role="group" aria-label="Choose photograph"><button type="button" class="active" aria-label="Show photograph 1" aria-pressed="true"></button><button type="button" aria-label="Show photograph 2" aria-pressed="false"></button></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Profile</div><h2>About Abdulsalam</h2><p class="section-intro">A professional journey shaped by public service, enterprise development, international engagement and community leadership.</p></div>
+      <div class="about-grid">
+        <div class="about-note">His leadership is rooted in public service and a belief that people and communities should have the opportunities and institutional support they need to reach their potential.</div>
+        <div class="about-copy">
+          <p>Abdulsalam began in public-sector development, working within Niger State's Sustainable Development Goals (SDGs) implementation framework. Since then, his work has expanded across international development, enterprise development, youth advocacy, research and community leadership in Nigeria, the United States, the United Kingdom and Bangladesh.</p>
+          <p>His experience includes contributing to entrepreneurship and livelihood programmes in Niger State, advising on rural enterprise development in Bangladesh, engaging in development advocacy in the United Kingdom and leading a community resource centre in Oke-Ogun, Oyo State.</p>
+          <p>He holds an MSc in International Business Management from the University of Surrey, where he graduated with Distinction and received the Surrey Business School Prize for the highest overall average in his cohort. His leadership and professional development opportunities include the Mandela Washington Fellowship, Chevening Scholarship, Dartmouth Alumni Enrichment Institute and Legislative Mentorship Initiative.</p>
+          <p>Today, he leads the Jonah Otunla Resource Center in Atisbo LGA, Oyo State, while developing research interests in international business, entrepreneurship and development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="journey">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">2017—Present</div><h2>Leadership journey</h2><p class="section-intro">A reverse-chronological record of leadership roles, fellowships, volunteering, community development and institutional engagements. Programme-level figures are identified as such.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter leadership journey">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-chip" data-filter="leadership" aria-pressed="false">Leadership</button>
+        <button type="button" class="filter-chip" data-filter="fellowships" aria-pressed="false">Fellowships</button>
+        <button type="button" class="filter-chip" data-filter="research" aria-pressed="false">Research</button>
+        <button type="button" class="filter-chip" data-filter="community" aria-pressed="false">Community</button>
+        <button type="button" class="filter-chip" data-filter="international" aria-pressed="false">International</button>
+      </div>
+      <p class="sr-only" id="filterStatus" role="status" aria-live="polite"></p>
+      <div class="timeline">
+
+        <article class="timeline-item" data-categories="leadership community">
+          <div class="timeline-date">January 2026<br>—Present</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Centre Head and Programmes Manager</h3><div class="org">Jonah Otunla Resource Center (JORC)</div><div class="place">Irawo-Owode, Atisbo LGA, Oyo State, Nigeria</div>
+              <p>Abdulsalam leads JORC, a free digital skills training centre and library serving rural communities in Oke-Ogun. He oversees ICT training, library services, research, administration and community engagement, with a focus on closing digital and literacy gaps for people who have had limited access to these opportunities.</p>
+              <p>The centre's flagship programmes are <strong>#DigitalAccessForAll</strong>, which teaches practical ICT and AI skills, and <strong>#InclusiveLibraryAccess</strong>, which supports the library and a children's Reading Club. His priorities include digital inclusion, education and literacy, youth employability, institutional systems, community research and partnerships.</p>
+              <div class="metrics-heading">JORC first-year results · 2025–2026</div>
+              <div class="metrics-grid">
+                <div class="metric"><strong>1,001</strong><span>Community members registered</span></div>
+                <div class="metric"><strong>6,500+</strong><span>Purposeful facility visits</span></div>
+                <div class="metric"><strong>1,400+</strong><span>Library books</span></div>
+                <div class="metric"><strong>400+</strong><span>Regular library users</span></div>
+                <div class="metric"><strong>330+</strong><span>Beneficiaries trained in digital skills</span></div>
+                <div class="metric"><strong>134</strong><span>Students prepared for computer-based exams</span></div>
+                <div class="metric"><strong>56%+</strong><span>Female participation</span></div>
+                <div class="metric"><strong>13</strong><span>Schools reached through outreach</span></div>
+              </div>
+              <p class="metric-note">These figures describe the centre's reported first-year results for 2025–2026.</p>
+              <p>In February 2026, the centre also delivered a three-day intensive programme for five teachers covering AI lesson planning, spreadsheets and animated slides. All five participants said they would recommend the training.</p>
+              <div class="tags"><span class="tag">Community leadership</span><span class="tag">Digital inclusion</span><span class="tag">Rural development</span><span class="tag">Education</span><span class="tag">Institutional development</span></div>
+              <div class="links"><a href="https://jonahotunlarc.com/" target="_blank" rel="noopener">JORC website ↗</a><span class="pending">#DigitalAccessForAll: add programme link</span><span class="pending">#InclusiveLibraryAccess: add programme link</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/jorc_photo_1.jpg" target="_blank" rel="noopener"><img src="assets/jorc_photo_1.jpg" alt="Photograph 1 from the Jonah Otunla Resource Center" loading="lazy" decoding="async"></a><a href="assets/jorc_photo_2.jpg" target="_blank" rel="noopener"><img src="assets/jorc_photo_2.jpg" alt="Photograph 2 from the Jonah Otunla Resource Center" loading="lazy" decoding="async"></a><a href="assets/jorc_photo_3.jpg" target="_blank" rel="noopener"><img src="assets/jorc_photo_3.jpg" alt="Photograph 3 from the Jonah Otunla Resource Center" loading="lazy" decoding="async"></a><a href="assets/jorc_photo_4.jpg" target="_blank" rel="noopener"><img src="assets/jorc_photo_4.jpg" alt="Photograph 4 from the Jonah Otunla Resource Center" loading="lazy" decoding="async"></a><a href="assets/jorc_photo_5.jpg" target="_blank" rel="noopener" class="wide"><img src="assets/jorc_photo_5.jpg" alt="Photograph 5 from the Jonah Otunla Resource Center" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the Jonah Otunla Resource Center.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="leadership fellowships">
+          <div class="timeline-date">November<br>2026</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Legislative Mentorship Initiative Fellow</h3><div class="org">Legislative Mentorship Initiative (LMI)</div><div class="place">Abuja, Nigeria · Fifth Cohort</div>
+              <p>Abdulsalam was one of 50 fellows selected from more than 7,000 applicants for the fifth cohort of the Legislative Mentorship Initiative, representing Oyo State. Founded by Rt. Hon. Femi Gbajabiamila, the three-week residential fellowship covered legislative processes, democratic governance, public policy and leadership.</p>
+              <p>Engagements with legislators, policy practitioners and governance experts sharpened his interest in translating development challenges into practical policy. His focus areas include youth development, entrepreneurship, agricultural development, fair trade and investment protection, particularly stronger protection for Nigerian farmers in export-oriented value chains.</p>
+              <div class="tags"><span class="tag">Legislative governance</span><span class="tag">Public policy</span><span class="tag">Democratic institutions</span><span class="tag">National development</span></div>
+              <div class="links"><a href="https://lmi.ng/fellowship/" target="_blank" rel="noopener">Official fellowship page ↗</a><a href="https://lmi.ng/blog/rt-hon-femi-gbajabiamila-announces-commencement-of-fifth-cohort-of-legislative-mentorship-initiative-reaffirms-commitment-to-strengthening-youth-leadership-in-nigeria/" target="_blank" rel="noopener">Fifth cohort announcement ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/lmi_photo_1.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_1.jpg" alt="Photograph 1 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_2.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_2.jpg" alt="Photograph 2 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_3.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_3.jpg" alt="Photograph 3 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_4.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_4.jpg" alt="Photograph 4 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_5.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_5.jpg" alt="Photograph 5 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_6.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_6.jpg" alt="Photograph 6 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_7.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_7.jpg" alt="Photograph 7 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_8.jpg" target="_blank" rel="noopener"><img src="assets/lmi_photo_8.jpg" alt="Photograph 8 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a><a href="assets/lmi_photo_9.jpg" target="_blank" rel="noopener" class="wide"><img src="assets/lmi_photo_9.jpg" alt="Photograph 9 from the Legislative Mentorship Initiative" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the Legislative Mentorship Initiative, fifth cohort.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="fellowships international">
+          <div class="timeline-date">2026</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>AI and Digital Transformation in Government</h3><div class="org">Saïd Business School, University of Oxford · UNESCO partnership</div><div class="place">Executive programme · Online</div>
+              <p>Professional development focused on AI and digital transformation in the public sector. The programme examines how public-sector leaders can shape digital governance and the responsible adoption of AI in government.</p>
+              <div class="tags"><span class="tag">Digital government</span><span class="tag">AI and public services</span><span class="tag">Public-sector innovation</span></div>
+              <div class="links"><a href="https://adt.cfg.ae/en/" target="_blank" rel="noopener">Official programme page ↗</a><a href="https://www.sbs.ox.ac.uk/" target="_blank" rel="noopener">Oxford Saïd ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/oxford_ai_programme.jpg" target="_blank" rel="noopener" class="wide"><img src="assets/oxford_ai_programme.jpg" alt="Photograph from the AI and Digital Transformation in Government programme" loading="lazy" decoding="async"></a></div><p class="photo-caption">AI and Digital Transformation in Government programme.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="international fellowships">
+          <div class="timeline-date">2026</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>British Council / Chevening Alumni Engagement</h3><div class="org">British Council and Chevening Alumni</div><div class="place">Lagos, Nigeria · 2026</div>
+              <p>Abdulsalam participated in a British Council/Chevening alumni meeting with Mr Simon Field, UK Deputy Head of Mission at the British Deputy High Commission in Lagos. The engagement brought him together with fellow alumni and a senior representative of the UK mission.</p>
+              <div class="tags"><span class="tag">Alumni engagement</span><span class="tag">International relations</span><span class="tag">Professional networking</span></div>
+              <div class="links"><a href="https://www.britishcouncil.org.ng/" target="_blank" rel="noopener">British Council Nigeria ↗</a><a href="https://www.gov.uk/world/organisations/british-deputy-high-commission-lagos" target="_blank" rel="noopener">British Deputy High Commission Lagos ↗</a><a href="https://www.chevening.org/" target="_blank" rel="noopener">Chevening ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/chevening_alumni_1.jpg" target="_blank" rel="noopener"><img src="assets/chevening_alumni_1.jpg" alt="Photograph 1 from the British Council/Chevening alumni engagement" loading="lazy" decoding="async"></a><a href="assets/chevening_alumni_2.jpg" target="_blank" rel="noopener"><img src="assets/chevening_alumni_2.jpg" alt="Photograph 2 from the British Council/Chevening alumni engagement" loading="lazy" decoding="async"></a><a href="assets/chevening_alumni_3.jpg" target="_blank" rel="noopener"><img src="assets/chevening_alumni_3.jpg" alt="Photograph 3 from the British Council/Chevening alumni engagement" loading="lazy" decoding="async"></a><a href="assets/chevening_alumni_4.jpg" target="_blank" rel="noopener"><img src="assets/chevening_alumni_4.jpg" alt="Photograph 4 from the British Council/Chevening alumni engagement" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the 2026 British Council/Chevening alumni meeting.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="leadership community">
+          <div class="timeline-date">January—<br>December 2025</div><span class="timeline-dot"></span>
+          <div class="timeline-card no-photo">
+            <div>
+              <h3>Course Coordinator</h3><div class="org">ILETS Course · School of Entrepreneurship</div><div class="place">Oyo, Kwara and Lagos States, Nigeria</div>
+              <p>Abdulsalam coordinated course activities and supported programme delivery across three states. His responsibilities included supporting communication between teams in each location and helping coordinate implementation.</p>
+              <p>The role strengthened his experience in cross-location coordination, team management and entrepreneurship education.</p>
+              <div class="tags"><span class="tag">Programme coordination</span><span class="tag">Entrepreneurship education</span><span class="tag">Team management</span><span class="tag">Operational leadership</span></div>
+              <div class="links"><span class="pending">School of Entrepreneurship: add verified URL</span><span class="pending">ILETS programme: add programme link</span></div>
+            </div>
+                      </div>
+        </article>
+
+        <article class="timeline-item" data-categories="community">
+          <div class="timeline-date">2025</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Community Volunteering, Career Development and Institutional Engagements</h3><div class="org">YALI Network · Rolan Foundation · Wema Bank · University of Ibadan</div><div class="place">Ibadan and Nigeria · 2025</div>
+              <p>Abdulsalam volunteered in a community clean-up project in Ibadan organised through a partnership involving the YALI Network, Rolan Foundation and Wema Bank. The activity reflected his continued commitment to community participation and environmental responsibility.</p>
+              <p>He also participated in a panel session on career clarity and development attended by more than 600 students of the University of Ibadan, contributing to a discussion on career direction and personal development.</p>
+              <p>In 2025, he met Julie McKay, Cultural Affairs Officer at the US Embassy, in a separate institutional engagement.</p>
+              <div class="tags"><span class="tag">Community volunteering</span><span class="tag">Youth development</span><span class="tag">Career guidance</span><span class="tag">Institutional engagement</span></div>
+              <div class="links"><a href="https://yali.state.gov/" target="_blank" rel="noopener">YALI Network ↗</a><a href="https://ui.edu.ng/" target="_blank" rel="noopener">University of Ibadan ↗</a><a href="https://www.wemabank.com/" target="_blank" rel="noopener">Wema Bank ↗</a><a href="https://ng.usembassy.gov/" target="_blank" rel="noopener">US Embassy Nigeria ↗</a><span class="pending">Rolan Foundation: add official programme link if available</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/community_engagement_1.jpg" target="_blank" rel="noopener"><img src="assets/community_engagement_1.jpg" alt="Photograph 1 from community volunteering, career development and institutional engagements" loading="lazy" decoding="async"></a><a href="assets/community_engagement_2.jpg" target="_blank" rel="noopener"><img src="assets/community_engagement_2.jpg" alt="Photograph 2 from community volunteering, career development and institutional engagements" loading="lazy" decoding="async"></a><a href="assets/community_engagement_3.jpg" target="_blank" rel="noopener"><img src="assets/community_engagement_3.jpg" alt="Photograph 3 from community volunteering, career development and institutional engagements" loading="lazy" decoding="async"></a><a href="assets/community_engagement_4.jpg" target="_blank" rel="noopener"><img src="assets/community_engagement_4.jpg" alt="Photograph 4 from community volunteering, career development and institutional engagements" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from 2025 community volunteering, career development and institutional engagements.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="community leadership">
+          <div class="timeline-date">2024</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Scholarship and Fellowship Application Mentorship</h3><div class="org">Federal University of Technology, Minna</div><div class="place">Minna, Niger State, Nigeria · 2024</div>
+              <p>Abdulsalam provided scholarship and fellowship application mentorship to 200 students of the Federal University of Technology, Minna. The engagement extended his work in youth development and access to educational opportunities, drawing on his own experience of international scholarship and fellowship programmes.</p>
+              <div class="tags"><span class="tag">Student mentorship</span><span class="tag">Scholarship access</span><span class="tag">Youth development</span><span class="tag">Higher education</span></div>
+              <div class="links"><a href="https://www.futminna.edu.ng/" target="_blank" rel="noopener">Federal University of Technology, Minna ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/futminna_mentorship_1.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_1.jpg" alt="Photograph 1 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a><a href="assets/futminna_mentorship_2.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_2.jpg" alt="Photograph 2 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a><a href="assets/futminna_mentorship_3.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_3.jpg" alt="Photograph 3 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a><a href="assets/futminna_mentorship_4.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_4.jpg" alt="Photograph 4 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a><a href="assets/futminna_mentorship_5.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_5.jpg" alt="Photograph 5 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a><a href="assets/futminna_mentorship_6.jpg" target="_blank" rel="noopener"><img src="assets/futminna_mentorship_6.jpg" alt="Photograph 6 from the scholarship and fellowship application mentorship at FUT Minna" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the mentorship session for 200 students at FUT Minna.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="international leadership">
+          <div class="timeline-date">2024<br>10 months</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Social Enterprise Development Advisor</h3><div class="org">Voluntary Service Overseas (VSO)</div><div class="place">Bangladesh · International development assignment</div>
+              <p>Abdulsalam advised on a VSO programme supporting more than 500 rural entrepreneurs, including women, young people and smallholder farmers. His work focused on strengthening enterprise capacity and livelihood opportunities in rural communities.</p>
+              <p>Working across cultures reinforced the importance of locally designed approaches to rural enterprise development and the potential of social enterprises and inclusive business models to address socioeconomic challenges in developing economies.</p>
+              <div class="tags"><span class="tag">International development</span><span class="tag">Social enterprise</span><span class="tag">Rural entrepreneurship</span><span class="tag">Livelihoods</span><span class="tag">Cross-cultural collaboration</span></div>
+              <div class="links"><a href="https://www.vsointernational.org/" target="_blank" rel="noopener">VSO official website ↗</a><span class="pending">Bangladesh programme page: add verified URL</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/vso_bangladesh.png" target="_blank" rel="noopener" class="wide"><img src="assets/vso_bangladesh.png" alt="Photograph from the VSO social enterprise development assignment in Bangladesh" loading="lazy" decoding="async"></a></div><p class="photo-caption">VSO social enterprise development assignment, Bangladesh.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="international community">
+          <div class="timeline-date">2023</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Youth Ambassador</h3><div class="org">ONE Campaign</div><div class="place">Guildford, United Kingdom</div>
+              <p>Abdulsalam represented Guildford as a ONE Campaign Youth Ambassador, advocating for sustained international development commitments to Africa.</p>
+              <p>He participated in parliamentary engagement, including meetings with Members of the UK Parliament on development in Africa and advocacy for sustained development funding. The experience strengthened his understanding of how advocacy connects global commitments to outcomes in developing economies.</p>
+              <div class="tags"><span class="tag">Youth advocacy</span><span class="tag">International development</span><span class="tag">Public engagement</span><span class="tag">Global partnerships</span></div>
+              <div class="links"><a href="https://www.one.org/get-involved/become-a-youth-ambassador/" target="_blank" rel="noopener">ONE Youth Ambassador programme ↗</a><a href="https://www.one.org/" target="_blank" rel="noopener">ONE Campaign ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/one_campaign_1.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_1.jpg" alt="Photograph 1 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a><a href="assets/one_campaign_2.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_2.jpg" alt="Photograph 2 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a><a href="assets/one_campaign_3.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_3.jpg" alt="Photograph 3 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a><a href="assets/one_campaign_4.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_4.jpg" alt="Photograph 4 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a><a href="assets/one_campaign_5.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_5.jpg" alt="Photograph 5 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a><a href="assets/one_campaign_6.jpg" target="_blank" rel="noopener"><img src="assets/one_campaign_6.jpg" alt="Photograph 6 from ONE Campaign youth ambassador advocacy in the United Kingdom" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from ONE Campaign advocacy and parliamentary engagement in 2023.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="research fellowships">
+          <div class="timeline-date">2023</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Development Research Fellow</h3><div class="org">Dataville Research LLC</div><div class="place">Nigeria</div>
+              <p>The fellowship developed his practical research skills in literature reviews, survey design, large-dataset management and forecasting. Training included the use of KoboToolbox, Google Earth Pro, Microsoft Excel and SPSS.</p>
+              <p>The experience deepened his commitment to evidence-informed development and public policy.</p>
+              <div class="tags"><span class="tag">Development research</span><span class="tag">Data analysis</span><span class="tag">Research methods</span><span class="tag">Evidence-informed policy</span></div>
+              <div class="links"><a href="https://datavillegroup.com/" target="_blank" rel="noopener">Dataville official website ↗</a><span class="pending">Fellowship page: add if available</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/dataville_fellowship.png" target="_blank" rel="noopener" class="wide"><img src="assets/dataville_fellowship.png" alt="Photograph from the Dataville Research Fellowship" loading="lazy" decoding="async"></a></div><p class="photo-caption">Development Research Fellowship, Dataville Research LLC.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="research fellowships international">
+          <div class="timeline-date">September 2022—<br>November 2023</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>MSc International Business Management · Chevening Scholar</h3><div class="org">University of Surrey Business School</div><div class="place">Guildford, United Kingdom</div>
+              <p>Abdulsalam studied at the University of Surrey on a Chevening Scholarship and graduated with Distinction, achieving a final-level average of 74.50. He received the Surrey Business School Prize for the highest overall average in his cohort and completed the Global Graduate Award in Sustainability.</p>
+              <p>His dissertation, <em>Analysing the Country-level Barriers to Inward Foreign Direct Investment (FDI) in Nigeria's Clean Energy Sector</em>, examined how regulatory quality, governance effectiveness and policy uncertainty shape investment. The research helped establish his interests in international business, SME internationalisation, diaspora networks and trade.</p>
+              <div class="tags"><span class="tag">International business</span><span class="tag">Global strategy</span><span class="tag">Research methods</span><span class="tag">Foreign direct investment</span><span class="tag">Sustainability</span></div>
+              <div class="links"><a href="https://www.surrey.ac.uk/postgraduate/international-business-management-msc" target="_blank" rel="noopener">MSc programme ↗</a><a href="https://www.chevening.org/scholarship/nigeria/" target="_blank" rel="noopener">Chevening in Nigeria ↗</a><a href="https://www.surrey.ac.uk/business-school" target="_blank" rel="noopener">Surrey Business School ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/chevening_msc_1.jpg" target="_blank" rel="noopener"><img src="assets/chevening_msc_1.jpg" alt="Photograph 1 from the MSc International Business Management and Chevening Scholarship" loading="lazy" decoding="async"></a><a href="assets/chevening_msc_2.jpg" target="_blank" rel="noopener"><img src="assets/chevening_msc_2.jpg" alt="Photograph 2 from the MSc International Business Management and Chevening Scholarship" loading="lazy" decoding="async"></a><a href="assets/chevening_msc_3.jpg" target="_blank" rel="noopener"><img src="assets/chevening_msc_3.jpg" alt="Photograph 3 from the MSc International Business Management and Chevening Scholarship" loading="lazy" decoding="async"></a><a href="assets/chevening_msc_4.jpg" target="_blank" rel="noopener"><img src="assets/chevening_msc_4.jpg" alt="Photograph 4 from the MSc International Business Management and Chevening Scholarship" loading="lazy" decoding="async"></a><a href="assets/chevening_msc_5.jpg" target="_blank" rel="noopener"><img src="assets/chevening_msc_5.jpg" alt="Photograph 5 from the MSc International Business Management and Chevening Scholarship" loading="lazy" decoding="async"></a></div><p class="photo-caption">MSc International Business Management and Chevening Scholarship photographs.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="fellowships international">
+          <div class="timeline-date">2022</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Alumni Enrichment Institute Participant</h3><div class="org">Dartmouth College · John Sloan Dickey Center for International Understanding</div><div class="place">United States</div>
+              <p>Participated in a professional learning programme on international development and cooperation. The institute connected him with a wider network of fellows and practitioners and strengthened his understanding of the contribution emerging leaders can make to global challenges.</p>
+              <div class="tags"><span class="tag">International engagement</span><span class="tag">Leadership development</span><span class="tag">Global affairs</span></div>
+              <div class="links"><a href="https://dickey.dartmouth.edu/" target="_blank" rel="noopener">John Sloan Dickey Center ↗</a><a href="https://home.dartmouth.edu/" target="_blank" rel="noopener">Dartmouth College ↗</a><span class="pending">Alumni Institute page: add if available</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/dartmouth_1.jpg" target="_blank" rel="noopener"><img src="assets/dartmouth_1.jpg" alt="Photograph 1 from the Dartmouth Alumni Enrichment Institute" loading="lazy" decoding="async"></a><a href="assets/dartmouth_2.jpg" target="_blank" rel="noopener"><img src="assets/dartmouth_2.jpg" alt="Photograph 2 from the Dartmouth Alumni Enrichment Institute" loading="lazy" decoding="async"></a><a href="assets/dartmouth_3.jpg" target="_blank" rel="noopener"><img src="assets/dartmouth_3.jpg" alt="Photograph 3 from the Dartmouth Alumni Enrichment Institute" loading="lazy" decoding="async"></a><a href="assets/dartmouth_4.jpg" target="_blank" rel="noopener"><img src="assets/dartmouth_4.jpg" alt="Photograph 4 from the Dartmouth Alumni Enrichment Institute" loading="lazy" decoding="async"></a><a href="assets/dartmouth_5.jpg" target="_blank" rel="noopener"><img src="assets/dartmouth_5.jpg" alt="Photograph 5 from the Dartmouth Alumni Enrichment Institute" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the Alumni Enrichment Institute at Dartmouth College.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="fellowships international leadership">
+          <div class="timeline-date">2021–2022</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>Mandela Washington Fellow</h3><div class="org">Young African Leaders Initiative (YALI) · University of Notre Dame</div><div class="place">United States · Business and Entrepreneurship Track</div>
+              <p>Abdulsalam was selected for the flagship Mandela Washington Fellowship, joining the Business and Entrepreneurship track hosted by the Pulte Institute at the University of Notre Dame.</p>
+              <p>The programme brought emerging African leaders together for intensive leadership training and professional exchange. It shaped his perspective on entrepreneurship as a pathway for addressing unemployment and poverty across African economies.</p>
+              <div class="tags"><span class="tag">African leadership</span><span class="tag">Entrepreneurship</span><span class="tag">Business development</span><span class="tag">Youth empowerment</span><span class="tag">International exchange</span></div>
+              <div class="links"><a href="https://www.mandelawashingtonfellowship.org/" target="_blank" rel="noopener">Mandela Washington Fellowship ↗</a><a href="https://pulte.nd.edu/projects/mwf/" target="_blank" rel="noopener">Notre Dame programme ↗</a></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/mandela_1.jpg" target="_blank" rel="noopener"><img src="assets/mandela_1.jpg" alt="Photograph 1 from the Mandela Washington Fellowship" loading="lazy" decoding="async"></a><a href="assets/mandela_2.jpg" target="_blank" rel="noopener"><img src="assets/mandela_2.jpg" alt="Photograph 2 from the Mandela Washington Fellowship" loading="lazy" decoding="async"></a><a href="assets/mandela_3.jpg" target="_blank" rel="noopener"><img src="assets/mandela_3.jpg" alt="Photograph 3 from the Mandela Washington Fellowship" loading="lazy" decoding="async"></a><a href="assets/mandela_4.jpg" target="_blank" rel="noopener"><img src="assets/mandela_4.jpg" alt="Photograph 4 from the Mandela Washington Fellowship" loading="lazy" decoding="async"></a><a href="assets/mandela_5.jpg" target="_blank" rel="noopener"><img src="assets/mandela_5.jpg" alt="Photograph 5 from the Mandela Washington Fellowship" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from the Mandela Washington Fellowship.</p></div></div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-categories="leadership community">
+          <div class="timeline-date">2017—2020</div><span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <div>
+              <h3>MIS Officer, then SDGs Implementation Officer</h3><div class="org">Office of the Governor, Niger State · SDGs Implementation Framework</div><div class="place">Niger State, Nigeria</div>
+              <p>Abdulsalam began his career in the Governor's Office, working within the state's Sustainable Development Goals (SDGs) implementation framework. He progressed from Management Information Systems (MIS) Officer to SDGs Implementation Officer, handling information management, programme implementation, development monitoring, stakeholder coordination and youth engagement.</p>
+              <p>He contributed to entrepreneurship and livelihood programmes under SDG 8: Decent Work and Economic Growth. One initiative began as a pilot with approximately 50 beneficiaries in Kontagora and was expanded across all 24 local government areas of Niger State, reaching more than 3,000 women and young people.</p>
+              <p>He also contributed to vocational and entrepreneurship training organised through the Office of the Governor of Niger State in 2018–2019. In 2019–2020, he organised further vocational entrepreneurship training through his enterprise in partnership with the Office of the Wife of the Governor of Niger State. The documented activities included practical skills sessions and participant graduation.</p>
+              <p>A 2019 graduation ceremony for one of the training cohorts was attended by former Niger State Governor Abubakar Sani Bello and other dignitaries. He also completed a year of service executing SDG projects and supported youth engagement work with the National Youth Service Corps (NYSC) Community Development Service.</p>
+              <p>These experiences provided his grounding in public administration, programme delivery and practical enterprise support, and shaped his continuing interest in how public institutions and local initiatives can support jobs and inclusive growth.</p>
+              <div class="tags"><span class="tag">Public administration</span><span class="tag">SDGs implementation</span><span class="tag">Entrepreneurship</span><span class="tag">Livelihoods</span><span class="tag">Youth engagement</span></div>
+              <div class="links"><a href="https://nigerstate.gov.ng/" target="_blank" rel="noopener">Niger State Government ↗</a><a href="https://sdgs.un.org/goals" target="_blank" rel="noopener">UN Sustainable Development Goals ↗</a><span class="pending">Former Office / programme page: add if available</span></div>
+            </div>
+            <div class="timeline-photo"><div><div class="photo-gallery"><a href="assets/niger_sdgs_1.jpg" target="_blank" rel="noopener" class="wide"><img src="assets/niger_sdgs_1.jpg" alt="Photograph 1 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a><a href="assets/niger_sdgs_2.jpg" target="_blank" rel="noopener"><img src="assets/niger_sdgs_2.jpg" alt="Photograph 2 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a><a href="assets/niger_sdgs_3.jpg" target="_blank" rel="noopener"><img src="assets/niger_sdgs_3.jpg" alt="Photograph 3 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a><a href="assets/niger_sdgs_4.jpg" target="_blank" rel="noopener"><img src="assets/niger_sdgs_4.jpg" alt="Photograph 4 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a><a href="assets/niger_sdgs_5.jpg" target="_blank" rel="noopener"><img src="assets/niger_sdgs_5.jpg" alt="Photograph 5 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a><a href="assets/niger_sdgs_6.jpg" target="_blank" rel="noopener"><img src="assets/niger_sdgs_6.jpg" alt="Photograph 6 from the Niger State Governor's Office and SDGs implementation work" loading="lazy" decoding="async"></a></div><p class="photo-caption">Photographs from public service and SDGs implementation in Niger State.</p></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="credentials">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Recognition and learning</div><h2>Fellowships and professional development</h2><p class="section-intro">Selected fellowships, scholarships, awards and executive learning programmes that have contributed to his leadership and research journey.</p></div>
+      <div class="credential-grid">
+        <article class="credential"><div class="year">2026</div><h3>Legislative Mentorship Initiative Fellow</h3><p>Fifth cohort · Nigeria</p><a href="https://lmi.ng/fellowship/" target="_blank" rel="noopener">Programme ↗</a></article>
+        <article class="credential"><div class="year">2026</div><h3>AI and Digital Transformation in Government</h3><p>Saïd Business School, University of Oxford · UNESCO partnership</p><a href="https://adt.cfg.ae/en/" target="_blank" rel="noopener">Programme ↗</a></article>
+        <article class="credential"><div class="year">2023</div><h3>Surrey Business School Prize</h3><p>Highest overall average in MSc cohort</p><a href="https://www.surrey.ac.uk/business-school" target="_blank" rel="noopener">Surrey Business School ↗</a></article>
+        <article class="credential"><div class="year">2022–2023</div><h3>Chevening Scholarship</h3><p>UK Government · MSc study at the University of Surrey</p><a href="https://www.chevening.org/scholarship/nigeria/" target="_blank" rel="noopener">Chevening ↗</a></article>
+        <article class="credential"><div class="year">2023</div><h3>Global Graduate Award in Sustainability</h3><p>University of Surrey</p><a href="https://www.surrey.ac.uk/" target="_blank" rel="noopener">University of Surrey ↗</a></article>
+        <article class="credential"><div class="year">2023</div><h3>Development Research Fellowship</h3><p>Dataville Research LLC</p><a href="https://datavillegroup.com/" target="_blank" rel="noopener">Dataville ↗</a></article>
+        <article class="credential"><div class="year">2022</div><h3>Alumni Enrichment Institute</h3><p>Dartmouth College · John Sloan Dickey Center</p><a href="https://dickey.dartmouth.edu/" target="_blank" rel="noopener">Dickey Center ↗</a></article>
+        <article class="credential"><div class="year">2019</div><h3>Start-up Loop Programme</h3><p>German Corporation for International Cooperation (GIZ) · Certificate</p><a href="https://www.giz.de/en/html/index.html" target="_blank" rel="noopener">GIZ ↗</a></article>
+                <article class="credential"><div class="year">2021–2022</div><h3>Mandela Washington Fellowship</h3><p>YALI · University of Notre Dame</p><a href="https://www.mandelawashingtonfellowship.org/" target="_blank" rel="noopener">Fellowship ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="focus">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Professional interests</div><h2>Areas of leadership</h2><p class="section-intro">Nine years of work fall into five connected areas.</p></div>
+      <div class="areas-grid">
+        <article class="area"><div class="area-number">01</div><h3>Governance and Public Policy</h3><p>Public-sector work in Niger State and the Legislative Mentorship Initiative built his interest in institutional effectiveness, accountability and evidence-informed policy.</p></article>
+        <article class="area"><div class="area-number">02</div><h3>Entrepreneurship and Economic Development</h3><p>From Niger State to Bangladesh, he has worked on enterprise, livelihoods and inclusive economic participation.</p></article>
+        <article class="area"><div class="area-number">03</div><h3>Education and Digital Inclusion</h3><p>At JORC, he is expanding access to digital skills, books and learning for rural communities.</p></article>
+        <article class="area"><div class="area-number">04</div><h3>Youth and Community Development</h3><p>Across government, international and community settings, he has worked on youth empowerment, employability and participation.</p></article>
+        <article class="area"><div class="area-number">05</div><h3>International Development and Partnerships</h3><p>Work in Nigeria, the United Kingdom and Bangladesh has given him experience of cross-cultural collaboration and global partnerships.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Academic direction</div><h2>Research and academic interests</h2><p class="section-intro">Connecting international business and management research with enterprise development and public policy in emerging economies.</p></div>
+      <div class="research-grid">
+        <article class="research-panel">
+          <h3>Academic background</h3>
+          <p><strong>MSc International Business Management</strong><br>University of Surrey Business School, United Kingdom<br>2022–2023 · Distinction</p>
+          <p><strong>Dissertation:</strong> <em>Analysing the Country-level Barriers to Inward Foreign Direct Investment (FDI) in Nigeria's Clean Energy Sector.</em></p>
+          <p>The research examined how regulatory quality, governance effectiveness and policy uncertainty shape inward investment in Nigeria's clean energy sector.</p>
+          <p>He graduated with a final-level average of 74.50 and received the Surrey Business School Prize for the highest overall average in his cohort.</p>
+          <a href="https://www.surrey.ac.uk/postgraduate/international-business-management-msc" target="_blank" rel="noopener">University programme ↗</a>
+        </article>
+        <article class="research-panel">
+          <h3>Research interests</h3>
+          <ul>
+            <li>SME internationalisation in emerging markets.</li>
+            <li>Diaspora networks and international business development.</li>
+            <li>Digital transformation and international market access.</li>
+            <li>International trade, investment and investment protection.</li>
+            <li>Entrepreneurship and institutional development.</li>
+            <li>Sustainable business and inclusive economic growth.</li>
+          </ul>
+          <p>He is especially interested in how small and medium-sized enterprises can use diaspora networks, digital capabilities and international partnerships to overcome barriers to internationalisation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band"><div class="wrap"><blockquote>“Leadership is responsibility: to name the challenge, bring people and institutions together, strengthen systems and deliver practical solutions.”</blockquote><p>Leadership philosophy</p></div></section>
+
+  <section class="section" id="vision">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Looking ahead</div><h2>Vision and future directions</h2><p class="section-intro">He sees three connected paths, not separate careers.</p></div>
+      <div class="vision-grid">
+        <article class="vision-card"><h3>Research and Academia</h3><p>Contribute to international business and management research on emerging economies, and mentor young researchers and the next generation of leaders.</p></article>
+        <article class="vision-card"><h3>Public Policy and Development</h3><p>Help shape policies and institutions that promote entrepreneurship, trade, employment, investment and inclusive growth.</p></article>
+        <article class="vision-card"><h3>Institutional and Community Development</h3><p>Build partnerships that expand access to education, digital skills, enterprise opportunities and essential community resources.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="eyebrow">Professional engagement</div><h2>Connect with Abdulsalam</h2><p>Abdulsalam welcomes research collaboration, policy dialogue, speaking invitations and development partnerships in international business, public policy, entrepreneurship, youth development and digital inclusion.</p></div>
+      <div class="contact-details">
+        <div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/aderibigbe-abdulsalam-833879392/" target="_blank" rel="noopener">linkedin.com/in/aderibigbe-abdulsalam</a></div>
+        <div><strong>Email</strong><a href="mailto:aderibigbeabdulsalam@yahoo.com">aderibigbeabdulsalam@yahoo.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Abdulsalam Aderibigbe. All rights reserved.</span><span>Leadership · Development · Research · Public Policy</span></div></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close image viewer">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous image">&#8249;</button>
+  <figure class="lb-figure"><img id="lbImage" alt=""><figcaption><span id="lbCaption"></span><span id="lbCounter"></span></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next image">&#8250;</button>
+</div>
+<script>
+  const menuButton = document.getElementById('menuButton');
+  const navLinks = document.getElementById('navLinks');
+  menuButton.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false');
+  }));
+  function closeMenu() { navLinks.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false'); }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('click', e => { if (!e.target.closest('.topbar')) closeMenu(); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 960) closeMenu(); });
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+
+  const progressBar = document.getElementById('progressBar');
+  const navAnchors = Array.from(navLinks.querySelectorAll('a'));
+  const navSections = Array.from(document.querySelectorAll('main section[id]'));
+  let scrollTicking = false;
+  function updateScrollUI() {
+    const top = window.scrollY || document.documentElement.scrollTop;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = (max > 0 ? (top / max) * 100 : 0) + '%';
+    let current = navSections[0];
+    const probe = top + window.innerHeight * 0.35;
+    navSections.forEach(section => { if (section.offsetTop <= probe) current = section; });
+    navAnchors.forEach(link => link.classList.toggle('active', !!current && link.getAttribute('href') === '#' + current.id));
+    scrollTicking = false;
+  }
+  window.addEventListener('scroll', () => {
+    if (!scrollTicking) { requestAnimationFrame(updateScrollUI); scrollTicking = true; }
+  }, { passive: true });
+  window.addEventListener('resize', updateScrollUI);
+  updateScrollUI();
+
+  const revealTargets = document.querySelectorAll('.section-head, .about-note, .about-copy, .timeline-card, .credential, .area, .research-panel, .vision-card, .quote-band blockquote');
+  if ('IntersectionObserver' in window && !prefersReduced) {
+    revealTargets.forEach(el => el.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    revealTargets.forEach(el => revealObserver.observe(el));
+  }
+
+  document.querySelectorAll('.metric strong').forEach(el => {
+    const raw = el.textContent.trim();
+    const match = raw.match(/^([\d,]+)(.*)$/);
+    if (!match) return;
+    const target = Number(match[1].replace(/,/g, ''));
+    const suffix = match[2];
+    const comma = match[1].indexOf(',') !== -1;
+    const format = value => (comma ? value.toLocaleString('en-US') : String(value)) + suffix;
+    if (prefersReduced || !('IntersectionObserver' in window)) return;
+    el.textContent = format(0);
+    const observer = new IntersectionObserver((entries, obs) => {
+      if (!entries[0].isIntersecting) return;
+      obs.disconnect();
+      const start = performance.now();
+      const step = now => {
+        const progress = Math.min((now - start) / 1200, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = format(Math.round(target * eased));
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }, { threshold: 0.5 });
+    observer.observe(el);
+  });
+
+  const filterChips = document.querySelectorAll('.filter-chip');
+  const timelineItems = Array.from(document.querySelectorAll('.timeline-item'));
+  const filterStatus = document.getElementById('filterStatus');
+  filterChips.forEach(chip => chip.addEventListener('click', () => {
+    filterChips.forEach(c => {
+      const on = c === chip;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-pressed', String(on));
+    });
+    const filter = chip.dataset.filter;
+    let shown = 0;
+    timelineItems.forEach(item => {
+      const cats = (item.dataset.categories || '').split(' ');
+      const visible = filter === 'all' || cats.indexOf(filter) !== -1;
+      item.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    filterStatus.textContent = 'Showing ' + shown + ' ' + (shown === 1 ? 'entry' : 'entries') + '.';
+    requestAnimationFrame(updateScrollUI);
+  }));
+
+  const portraits = Array.from(document.querySelectorAll('#profileRotator a'));
+  const profileFrame = document.querySelector('.photo-frame');
+  const profileDots = Array.from(document.querySelectorAll('#profileDots button'));
+  const glowPairs = [
+    ['rgba(198,220,207,.85)', 'rgba(196,154,91,.85)'],
+    ['rgba(196,154,91,.85)', 'rgba(198,220,207,.85)']
+  ];
+  let activePortrait = 0;
+  let portraitTimer = null;
+  function setPortrait(index) {
+    activePortrait = (index + portraits.length) % portraits.length;
+    portraits.forEach((portrait, i) => {
+      const on = i === activePortrait;
+      portrait.classList.toggle('active', on);
+      portrait.setAttribute('aria-hidden', String(!on));
+      if (on) portrait.removeAttribute('tabindex'); else portrait.setAttribute('tabindex', '-1');
+    });
+    profileDots.forEach((dot, i) => {
+      const on = i === activePortrait;
+      dot.classList.toggle('active', on);
+      dot.setAttribute('aria-pressed', String(on));
+    });
+    const colors = glowPairs[activePortrait % glowPairs.length];
+    profileFrame.style.setProperty('--glow-a', colors[0]);
+    profileFrame.style.setProperty('--glow-b', colors[1]);
+  }
+  function startPortraits() {
+    if (prefersReduced || portraitTimer || portraits.length < 2) return;
+    portraitTimer = setInterval(() => setPortrait(activePortrait + 1), 4000);
+  }
+  function stopPortraits() {
+    if (portraitTimer) { clearInterval(portraitTimer); portraitTimer = null; }
+  }
+  if (portraits.length > 1) {
+    setPortrait(0);
+    profileDots.forEach((dot, i) => dot.addEventListener('click', () => setPortrait(i)));
+    profileFrame.addEventListener('mouseenter', stopPortraits);
+    profileFrame.addEventListener('mouseleave', startPortraits);
+    profileFrame.addEventListener('focusin', stopPortraits);
+    profileFrame.addEventListener('focusout', startPortraits);
+    startPortraits();
+  }
+
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbCounter = document.getElementById('lbCounter');
+  const lbClose = document.getElementById('lbClose');
+  const lbPrev = document.getElementById('lbPrev');
+  const lbNext = document.getElementById('lbNext');
+  let lbItems = [], lbIndex = 0, lbLastFocus = null;
+  function showLightboxImage(index) {
+    lbIndex = (index + lbItems.length) % lbItems.length;
+    const link = lbItems[lbIndex];
+    const img = link.querySelector('img');
+    lbImage.src = link.href;
+    lbImage.alt = img ? img.alt : '';
+    const galleryCaption = link.closest('.timeline-photo');
+    const caption = galleryCaption && galleryCaption.querySelector('.photo-caption');
+    lbCaption.textContent = caption ? caption.textContent.trim() : (img ? img.alt : '');
+    lbCounter.textContent = (lbIndex + 1) + ' / ' + lbItems.length;
+    lbPrev.classList.toggle('disabled', lbItems.length < 2);
+    lbNext.classList.toggle('disabled', lbItems.length < 2);
+  }
+  function openLightbox(items, index, trigger) {
+    if (!items.length) return;
+    lbItems = items;
+    lbLastFocus = trigger || document.activeElement;
+    showLightboxImage(index);
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    lbImage.removeAttribute('src');
+    if (lbLastFocus && lbLastFocus.focus) lbLastFocus.focus();
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('.photo-gallery a, #profileRotator a');
+    if (!link) return;
+    event.preventDefault();
+    const container = link.closest('.photo-gallery, #profileRotator');
+    const items = Array.from(container.querySelectorAll('a'));
+    openLightbox(items, Math.max(0, items.indexOf(link)), link);
+  });
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', () => showLightboxImage(lbIndex - 1));
+  lbNext.addEventListener('click', () => showLightboxImage(lbIndex + 1));
+  lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', event => {
+    if (!lightbox.classList.contains('open')) return;
+    if (event.key === 'Escape') closeLightbox();
+    else if (event.key === 'ArrowLeft') showLightboxImage(lbIndex - 1);
+    else if (event.key === 'ArrowRight') showLightboxImage(lbIndex + 1);
+  });
+  let touchStartX = 0;
+  lightbox.addEventListener('touchstart', event => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', event => {
+    const delta = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(delta) > 50) showLightboxImage(lbIndex + (delta < 0 ? 1 : -1));
+  }, { passive: true });
+</script>
+</body>
+</html>
